@@ -1,58 +1,380 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik Politikası / Privacy Policy — HISTORYTOWERS</title>
-<link rel="stylesheet" href="../style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gizlilik Politikası / Privacy Policy — HISTORYTOWERS | Fairbear Studio</title>
+  <meta name="description" content="HISTORYTOWERS (Fairbear Studio) mobil oyununun Türkçe ve İngilizce gizlilik politikası. Tüm yaşlar için güvenli, sade ve şeffaf veri işleme ilkeleri.">
+  <style>
+    :root {
+      --bg: #0F1521;
+      --card: #161F30;
+      --border: #273248;
+      --accent: #E5A137;
+      --text: #F3EEE6;
+      --muted: #B6C0D2;
+      --link: #F2C97D;
+      --radius: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    header.topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 0.9rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    nav.links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+
+    nav.links a {
+      color: var(--link);
+      text-decoration: none;
+      padding: 5px 11px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--card);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    nav.links a:hover,
+    nav.links a:focus-visible {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    article.policy {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      margin-bottom: 36px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+      color: var(--text);
+    }
+
+    .meta {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.18rem;
+      color: var(--accent);
+      border-bottom: 1px solid rgba(39, 50, 72, 0.9);
+      padding-bottom: 6px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 22px;
+      color: var(--text);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent);
+    }
+
+    .callout {
+      background: rgba(15, 21, 33, 0.65);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin: 14px 0 18px;
+      font-size: 0.95rem;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        padding: 18px 14px 48px;
+      }
+      article.policy {
+        padding: 22px 18px;
+      }
+      h1 {
+        font-size: 1.55rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #111111;
+        font-size: 11pt;
+      }
+      header.topbar nav.links {
+        display: none;
+      }
+      article.policy {
+        background: #FFFFFF;
+        border: 1px solid #CCCCCC;
+        border-top: 2px solid #000000;
+        page-break-inside: auto;
+      }
+      h1, h2, p, li, a, .meta {
+        color: #111111;
+      }
+      .callout {
+        background: #F7F7F7;
+        border-color: #CCCCCC;
+      }
+    }
+  </style>
 </head>
 <body>
-<main>
-<p><a href="./">← HISTORYTOWERS</a> · <a href="#tr">Türkçe</a> · <a href="#en">English</a></p>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./">← <span>FAIRBEAR</span> STUDIO · HISTORYTOWERS</a>
+      <nav class="links" aria-label="Dil ve sayfa bağlantıları">
+        <a href="#tr">Türkçe</a>
+        <a href="#en">English</a>
+        <a href="../contact.html">İletişim / Contact</a>
+      </nav>
+    </header>
 
-<section id="tr" lang="tr">
-<h1>Gizlilik Politikası</h1>
-<p>Yürürlük tarihi: 27 Aralık 2026</p>
-<p>Bu politika, Fairbear Studio tarafından sunulan HISTORYTOWERS mobil oyunu için geçerlidir.</p>
-<h2>Bizim topladığımız veriler</h2>
-<p>Oyunda üyelik veya giriş yoktur. Sizden ad, e-posta ya da telefon numarası istemeyiz ve oyun kendi sunucularımıza veri göndermez. Oyun ilerlemeniz ve ayarlarınız cihazınızda saklanır; cihazınızın yedekleme özelliği açıksa bu yedeğe dahil olabilir.</p>
-<h2>İletişim formu</h2>
-<p>Web sitemizdeki formu kullanırsanız yazdığınız ad, e-posta adresi ve mesaj, Web3Forms hizmeti aracılığıyla bize e-posta olarak iletilir. Bunları yalnızca size yanıt vermek için kullanırız.</p>
-<h2>Reklamlar (Google AdMob)</h2>
-<p>Oyunda yalnızca sizin başlattığınız ödüllü video reklamlar bulunur. Reklamları sunan Google AdMob, reklam göstermek, ölçmek ve kötüye kullanımı önlemek için şu verileri işleyebilir: reklam kimliği gibi cihaz tanımlayıcıları, IP adresi (yaklaşık konum dahil), reklamlarla etkileşim bilgileri, tanılama ve performans verileri.</p>
-<p>Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, iş ortaklarından gelen verileri nasıl kullanır</a> · <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a></p>
-<h2>Seçenekleriniz</h2>
-<p>Yasaların gerektirdiği bölgelerde (ör. AEA ve Birleşik Krallık) reklam verileri için onayınız istenir. iOS'ta izleme izni ayrıca sorulur. Cihaz ayarlarınızdan reklam kimliğinizi sıfırlayabilir veya silebilir, izlemeyi kapatabilirsiniz. Reklam izlemek zorunlu değildir.</p>
-<h2>Verilerin silinmesi</h2>
-<p>Oyunu kaldırmak cihazdaki oyun verilerini siler; cihaz yedeğindeki kopyayı yedek ayarlarınızdan silebilirsiniz. Google'ın işlediği veriler için yukarıdaki Google sayfalarını kullanın. Sorularınız ve KVKK / GDPR kapsamındaki talepleriniz için bize yazın.</p>
-<h2>Çocuklar</h2>
-<p>Oyun 13 yaş altı çocuklara yönelik değildir ve onlardan bilerek veri toplamayız.</p>
-<h2>Değişiklikler ve iletişim</h2>
-<p>Politika değişirse bu sayfa ve yürürlük tarihi güncellenir. İletişim: <a href="../contact.html?app=HISTORYTOWERS">iletişim formu</a></p>
-</section>
+    <!-- TÜRKÇE VERSİYON -->
+    <article id="tr" class="policy" lang="tr">
+      <h1>Gizlilik Politikası</h1>
+      <p class="meta"><strong>Yürürlük tarihi:</strong> 27 Aralık 2026 &nbsp;·&nbsp; <strong>Uygulama:</strong> HISTORYTOWERS (Mobil Oyun)</p>
 
-<section id="en" lang="en">
-<h1>Privacy Policy</h1>
-<p>Effective date: 27 December 2026</p>
-<p>This policy applies to the mobile game HISTORYTOWERS, provided by Fairbear Studio.</p>
-<h2>Data we collect</h2>
-<p>The game has no accounts or sign-in. We do not ask for your name, email or phone number, and the game does not send data to servers of our own. Your progress and settings are stored on your device; they may be included in your device backup if you have it turned on.</p>
-<h2>Contact form</h2>
-<p>If you use the form on our website, the name, email address and message you enter are delivered to us by email through the Web3Forms service. We use them only to reply to you.</p>
-<h2>Advertising (Google AdMob)</h2>
-<p>The game only has rewarded video ads that you choose to watch. Google AdMob, which serves them, may process the following to show and measure ads and to prevent abuse: device identifiers such as the advertising ID, IP address (including approximate location), ad interactions, and diagnostic and performance data.</p>
-<p>Details: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
-<h2>Your choices</h2>
-<p>Where the law requires it (for example the EEA and the UK), you are asked for consent for advertising data. On iOS you are also asked for tracking permission. You can reset or delete your advertising ID and turn off tracking in your device settings. Watching ads is optional.</p>
-<h2>Deleting data</h2>
-<p>Uninstalling the game removes its data from your device; a copy in your device backup can be deleted in your backup settings. For data processed by Google, use the Google pages above. Write to us with questions or requests under the GDPR or Turkish KVKK.</p>
-<h2>Children</h2>
-<p>The game is not directed at children under 13 and we do not knowingly collect their data.</p>
-<h2>Changes and contact</h2>
-<p>If this policy changes, this page and its effective date are updated. Contact: <a href="../contact.html?app=HISTORYTOWERS">contact form</a></p>
-</section>
+      <div class="callout">
+        <p><strong>Kısa Özet:</strong> HISTORYTOWERS tüm yaş gruplarına (çocuklar ve aileler dahil) yönelik bir mobil oyundur. Üyelik veya hesap istemez, kendi sunucularımızda kişisel veri toplamayız. Reklamlar yalnızca sizin seçiminizle açılan ödüllü video reklamlardır ve çocuk kullanıcılar için yalnızca kişiselleştirilmemiş, yaşa uygun reklamlar sunulur.</p>
+      </div>
 
-<footer>© 2026 Fairbear Studio</footer>
-</main>
+      <h2>1. Veri Sorumlusu ve İletişim</h2>
+      <p>Bu gizlilik politikası, Türkiye merkezli bağımsız oyun geliştiricisi <strong>Fairbear Studio</strong> tarafından sunulan <strong>HISTORYTOWERS</strong> mobil oyunu için geçerlidir.</p>
+      <ul>
+        <li><strong>İletişim formu:</strong> <a href="../contact.html">fairbearstudio.github.io/contact.html</a></li>
+      </ul>
+
+      <h2>2. Bizim Topladığımız ve Sakladığımız Veriler</h2>
+      <p>Oyunda üyelik, giriş, sohbet, liderlik tablosu veya kullanıcı tarafından yüklenen içerik yoktur. Oyundan adınızı, e-posta adresinizi, telefon numaranızı, fotoğraflarınızı ya da hassas konum verilerinizi istemeyiz ve oyun kendi sunucularımıza herhangi bir veri göndermez.</p>
+      <p>Oyun ilerlemeniz, skorlarınız ve uygulama ayarlarınız yalnızca kendi cihazınızın yerel hafızasında saklanır. Cihazınızın işletim sistemi yedekleme özelliği (Google Yedekleme veya iCloud) açıksa bu yerel kayıtlar ilgili hizmetin koşulları altında kendi bulut yedeğinize dahil olabilir.</p>
+
+      <h2>3. Tüm Yaşlar ve Çocukların Gizliliği</h2>
+      <p>HISTORYTOWERS, 13 yaş altındaki çocuklar dahil <strong>tüm yaş gruplarına</strong> hitap eden bir oyundur. Çocukların gizliliğini korumak için <strong>Google Play Aile Politikası (Families Policy)</strong>, <strong>COPPA</strong>, <strong>GDPR</strong> ve <strong>KVKK</strong> ilkelerine uyarız:</p>
+      <ul>
+        <li>Çocuklardan ad, e-posta, telefon numarası, fotoğraf veya kesin konum gibi kişisel olarak tanımlayıcı bilgileri bilerek toplamayız.</li>
+        <li>Çocuk kullanıcılar (veya yaş bilgisi bilinmeyen ya da bulunduğu ülkede yasal dijital rıza yaşının altında kalan kullanıcılar) için reklamlar yalnızca <strong>kişiselleştirilmemiş (içerik bazlı)</strong> ve <strong>genel izleyici (G)</strong> içerik derecesinde sunulur.</li>
+        <li>Bu kullanıcılarda davranışsal profilleme, ilgi alanına dayalı hedefleme veya yeniden pazarlama yapılmaz; reklam kimliği (Advertising ID) bu amaçlarla kullanılmaz ve iOS’ta izleme izni (ATT) sorulmaz.</li>
+        <li>Uygulama içi yaş tercihi kullanıldığında bu bilgi yalnızca uygun reklam deneyimini belirlemek için cihazınızda yerel olarak işlenir ve sunucularımıza gönderilmez.</li>
+      </ul>
+      <p><strong>Ebeveyn ve yasal vasiler için:</strong> Çocuğunuzun bizimle iletişim formu ya da e-posta üzerinden kişisel veri paylaştığını düşünüyorsanız yukarıdaki iletişim formundan bize ulaşabilirsiniz; ilgili kayıtları en kısa sürede kalıcı olarak sileriz.</p>
+
+      <h2>4. Üçüncü Taraf Hizmetler ve Reklamlar (Google AdMob)</h2>
+      <p>Oyunda zorunlu reklam yoktur; yalnızca oyuncunun kendi isteğiyle başlattığı <strong>ödüllü video reklamlar</strong> yer alır. Bu reklamlar, Google Play Aile Sertifikalı reklam SDK’sı olan <strong>Google AdMob</strong> aracılığıyla sunulur.</p>
+      <p>Google AdMob, reklamları göstermek, sınırlandırmak, performansını ölçmek ve dolandırıcılık/kötüye kullanımı önlemek amacıyla aşağıdaki teknik verileri işleyebilir:</p>
+      <ul>
+        <li>Cihaz tanımlayıcıları (<em>yalnızca yetişkin / rıza verilmiş kullanıcılarda ve yasanın izin verdiği ölçüde reklam kimliği</em>),</li>
+        <li>IP adresi (ülke/şehir düzeyinde yaklaşık konum tahmini için kullanılabilir),</li>
+        <li>Reklamlarla etkileşim bilgileri (gösterim, izlenme veya tıklama),</li>
+        <li>Cihaz türü, işletim sistemi sürümü, tanılama ve performans verileri.</li>
+      </ul>
+      <p>Çocuklara yönelik veya kişiselleştirilmemiş reklam modunda AdMob, yalnızca reklamın çalışması, sıklık sınırlaması ve sahtecilik önleme için zorunlu teknik verileri işler; ilgi alanına dayalı profil oluşturmaz. Ayrıntılı bilgi için:</p>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google, iş ortaklarına ait site ve uygulamalardan gelen verileri nasıl kullanır?</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
+      </ul>
+      <p>Uygulamanın indirildiği mağaza platformları (<strong>Google Play</strong> ve <strong>Apple App Store</strong>), kurulum, güncelleme ve anonim çökme/kullanım istatistiklerini kendi bağımsız gizlilik politikaları çerçevesinde işleyebilir.</p>
+
+      <h2>5. Web Sitesi İletişim Formu (Web3Forms)</h2>
+      <p>Web sitemizdeki iletişim formunu kullandığınızda girdiğiniz <strong>ad, e-posta adresi ve mesaj içeriği</strong>, <strong>Web3Forms</strong> hizmeti aracılığıyla bize e-posta olarak iletilir. Bu veriler yalnızca talebinize yanıt vermek, teknik destek sağlamak ve yasal yükümlülüklerimizi yerine getirmek amacıyla işlenir; pazarlama amacıyla kullanılmaz ve üçüncü kişilere satılmaz.</p>
+      <p>Ayrıntılar: <a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">Web3Forms Gizlilik Politikası</a>.</p>
+
+      <h2>6. Hukuki Sebepler ve Yurt Dışına Veri Aktarımı</h2>
+      <p>Kişisel verileriniz, 6698 sayılı KVKK’nın 5. maddesi ve GDPR’nin 6. maddesi uyarınca şu hukuki sebeplere dayanarak işlenir:</p>
+      <ul>
+        <li><strong>İletişim talepleri:</strong> Talebinize yanıt verebilmek için meşru menfaatimiz ve/veya talebiniz kapsamındaki açık rızanız.</li>
+        <li><strong>Reklamlar ve teknik güvenlik:</strong> Yasaların gerektirdiği bölgelerde yetişkin kullanıcılar için <strong>açık rıza</strong>; kişiselleştirilmemiş içerik bazlı reklam gösterimi, kötüye kullanımın önlenmesi ve uygulama performansının korunması için <strong>meşru menfaat</strong>.</li>
+      </ul>
+      <p>Kullanılan üçüncü taraf hizmetler (Google AdMob ve Web3Forms) ile e-posta sağlayıcımız, sunucularını Türkiye veya Avrupa Ekonomik Alanı dışındaki ülkelerde barındırabilir. Bu aktarımlar ilgili sağlayıcıların yürürlükteki veri koruma taahhütleri ve standart sözleşme güvenceleri çerçevesinde gerçekleşir.</p>
+
+      <h2>7. Tercihleriniz ve Onayı Geri Çekme</h2>
+      <ul>
+        <li><strong>Bölgesel reklam onayı (AEA, Birleşik Krallık vb.):</strong> Yasaların gerektirdiği bölgelerde uygun yaş grubundaki kullanıcılara kişiselleştirilmiş reklamlar için onay ekranı gösterilir. Onayınızı istediğiniz zaman oyun içindeki <em>Ayarlar → Gizlilik Tercihleri</em> bölümünden değiştirebilir veya geri çekebilirsiniz.</li>
+        <li><strong>iOS İzleme İzni (ATT):</strong> Çocuk olmayan kullanıcılar için izin sorulduysa bu tercihi dilediğiniz zaman <em>iOS Ayarları → Gizlilik ve Güvenlik → İzleme</em> menüsünden kapatabilirsiniz.</li>
+        <li><strong>Cihaz reklam kimliği:</strong> Android ve iOS ayarlarınızdan reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
+        <li><strong>İsteğe bağlı reklamlar:</strong> Ödüllü video reklamları izlemek tamamen isteğe bağlıdır.</li>
+      </ul>
+
+      <h2>8. Veri Saklama Süresi ve Güvenlik</h2>
+      <p>Kendi sunucularımızda oyuncu verisi saklamadığımız için oyun verileri yalnızca siz uygulamayı silene kadar cihazınızda kalır. İletişim formu veya e-posta üzerinden gönderilen mesajlar, talebiniz sonuçlandırılıp makul bir takip süresi tamamlandıktan sonra (yasal bir zorunluluk olmadıkça en geç 12 ay içinde) silinir.</p>
+      <p>Web sitemiz ve iletişim formu HTTPS şifrelemesi ile korunur; ancak internet üzerinden yapılan hiçbir aktarımın %100 riskten arındırılmış olduğu garanti edilemez.</p>
+
+      <h2>9. Verilerin Silinmesi ve KVKK / GDPR Haklarınız</h2>
+      <p>Oyunu cihazınızdan kaldırmak yerel oyun verilerini siler. Bulut yedeğinizdeki kopyayı Google veya Apple hesabınızın yedekleme ayarlarından kaldırabilirsiniz. Google’ın işlediği reklam verileriyle ilgili yönetim araçlarına yukarıdaki Google bağlantılarından ulaşabilirsiniz.</p>
+      <p>KVKK’nın 11. maddesi ve GDPR’nin 15–22. maddeleri kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi/erişim talep etme, düzeltme veya silme isteme, işlemeyi kısıtlama ya da itiraz etme ve verdiğiniz onayı geri çekme haklarına sahipsiniz. Taleplerinizi <a href="../contact.html">iletişim formu</a> üzerinden iletebilirsiniz; başvurularınız en geç <strong>30 gün</strong> içinde ücretsiz olarak yanıtlanır. Ayrıca Türkiye’de <strong>Kişisel Verileri Koruma Kurumu’na (KVKK)</strong> veya ikamet ettiğiniz ülkedeki yetkili veri koruma otoritesine şikâyette bulunma hakkınız saklıdır.</p>
+
+      <h2>10. Değişiklikler</h2>
+      <p>Oyuna yeni bir özellik veya hizmet eklendiğinde ya da yasal gereklilikler değiştiğinde bu sayfa güncellenir ve üst kısımdaki yürürlük tarihi yenilenir.</p>
+    </article>
+
+    <!-- ENGLISH VERSION -->
+    <article id="en" class="policy" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Effective date:</strong> 27 December 2026 &nbsp;·&nbsp; <strong>App:</strong> HISTORYTOWERS (Mobile Game)</p>
+
+      <div class="callout">
+        <p><strong>Short Summary:</strong> HISTORYTOWERS is a mobile game designed for players of all ages (including children and families). It requires no account, and we do not collect personal data on servers of our own. Ads are strictly opt-in rewarded videos, and child users only receive non-personalized, age-appropriate ads.</p>
+      </div>
+
+      <h2>1. Data Controller and Contact</h2>
+      <p>This Privacy Policy applies to the mobile game <strong>HISTORYTOWERS</strong>, provided by <strong>Fairbear Studio</strong>, an independent game studio based in Türkiye.</p>
+      <ul>
+        <li><strong>Contact form:</strong> <a href="../contact.html">fairbearstudio.github.io/contact.html</a></li>
+      </ul>
+
+      <h2>2. Data We Collect and Store</h2>
+      <p>The game has no accounts, sign-in, chat, leaderboards, or user-generated content uploads. We do not ask for your name, email address, phone number, photos, or precise location, and the game does not send data to servers of our own.</p>
+      <p>Your game progress, scores, and settings are stored locally on your device. If your device’s backup service (Google Backup or iCloud) is enabled, that local save may be included in your personal cloud backup under your platform provider’s terms.</p>
+
+      <h2>3. All Ages and Children’s Privacy</h2>
+      <p>HISTORYTOWERS is directed at <strong>all ages</strong>, including children under 13. To protect children’s privacy, we follow the <strong>Google Play Families Policy</strong>, <strong>COPPA</strong>, <strong>GDPR</strong>, and Turkish <strong>KVKK</strong> principles:</p>
+      <ul>
+        <li>We do not knowingly collect personally identifiable information (such as name, email, phone number, photos, or precise location) from children.</li>
+        <li>For children (as well as users of unknown age or users below the legal age of digital consent in their country), ads are served strictly as <strong>non-personalized (contextual)</strong> ads rated for <strong>general audiences (G)</strong>.</li>
+        <li>Behavioral profiling, interest-based advertising, and remarketing are disabled for these users; the Advertising ID is not used for such purposes, and iOS App Tracking Transparency (ATT) permission is not requested for children.</li>
+        <li>Where an in-app age screen is used, the age choice is processed locally on your device to apply the appropriate ad experience and is never sent to our servers.</li>
+      </ul>
+      <p><strong>For parents and legal guardians:</strong> If you believe your child has shared personal data with us via email or our website contact form, please contact us using the details above and we will permanently delete it promptly.</p>
+
+      <h2>4. Third-Party Services and Advertising (Google AdMob)</h2>
+      <p>There are no forced ads in the game—only optional <strong>rewarded video ads</strong> that you choose to watch. Ads are served by <strong>Google AdMob</strong>, which participates in Google Play’s Families Self-Certified Ads SDK Program.</p>
+      <p>To serve and cap ads, measure performance, and prevent fraud or abuse, Google AdMob may process:</p>
+      <ul>
+        <li>Device identifiers (<em>the advertising ID is only used for personalized ads where permitted by law and for eligible adult users</em>),</li>
+        <li>IP address (which may indicate approximate country/city-level location),</li>
+        <li>Ad interaction data (such as views or taps),</li>
+        <li>Device model, operating system version, diagnostic, and performance data.</li>
+      </ul>
+      <p>In child-directed or non-personalized ad mode, AdMob processes only the limited technical data necessary to deliver contextual ads, enforce frequency caps, and prevent fraud—not to build interest-based profiles. For more details:</p>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      </ul>
+      <p>App distribution platforms (<strong>Google Play</strong> and the <strong>Apple App Store</strong>) may independently process installation, update, and anonymous diagnostic/usage telemetry under their own privacy policies.</p>
+
+      <h2>5. Website Contact Form (Web3Forms)</h2>
+      <p>If you submit the contact form on our website, the <strong>name, email address, and message</strong> you enter are forwarded to us by email through <strong>Web3Forms</strong>. We use this information solely to reply to your inquiry, provide support, or meet legal obligations—never for marketing or resale.</p>
+      <p>Details: <a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">Web3Forms Privacy Policy</a>.</p>
+
+      <h2>6. Legal Bases and International Transfers</h2>
+      <p>Under GDPR Article 6 and Turkish KVKK Article 5, data is processed on the following legal bases:</p>
+      <ul>
+        <li><strong>Support inquiries:</strong> Our legitimate interest in replying to your message and/or your request/consent.</li>
+        <li><strong>Advertising and security:</strong> <strong>Consent</strong> for eligible adult users where required by law; <strong>legitimate interest</strong> for serving non-personalized contextual ads, preventing abuse, and maintaining app stability.</li>
+      </ul>
+      <p>Our third-party service providers (Google AdMob, Web3Forms, and our email provider) may process data on servers located outside Türkiye or the European Economic Area (EEA). Such transfers rely on the providers’ applicable data protection safeguards and standard contractual mechanisms.</p>
+
+      <h2>7. Your Choices and Withdrawing Consent</h2>
+      <ul>
+        <li><strong>Regional ad consent (EEA, UK, etc.):</strong> Where required by law, eligible adult users are asked for consent before personalized ads are shown. You can change or withdraw your consent at any time via <em>Settings → Privacy Preferences</em> inside the game.</li>
+        <li><strong>iOS Tracking Permission (ATT):</strong> For non-child users shown an ATT prompt, you can disable tracking anytime under <em>iOS Settings → Privacy &amp; Security → Tracking</em>.</li>
+        <li><strong>Advertising ID:</strong> You can reset or delete your advertising ID in your Android or iOS device settings.</li>
+        <li><strong>Optional ads:</strong> Watching rewarded video ads is always optional.</li>
+      </ul>
+
+      <h2>8. Data Retention and Security</h2>
+      <p>Because we store no player data on our own servers, local game data remains on your device only until you delete the app. Messages sent through the contact form or email are deleted after your request is resolved and a reasonable follow-up period ends (no later than 12 months unless legally required otherwise).</p>
+      <p>Our website and contact form use HTTPS encryption; however, no method of transmission over the internet is guaranteed to be 100% secure.</p>
+
+      <h2>9. Deleting Data and Your GDPR / KVKK Rights</h2>
+      <p>Uninstalling the game removes its local data from your device; backup copies can be removed from your Google or Apple account backup settings. For ad data managed by Google, please use the Google policy links above.</p>
+      <p>Under the GDPR (Articles 15–22) and Turkish KVKK (Article 11), you have the right to request access to, correction of, or deletion of your personal data, restrict or object to processing, and withdraw consent. Please contact us through the <a href="../contact.html">contact form</a>; we respond free of charge within <strong>30 days / one month</strong>. You also have the right to lodge a complaint with your local data protection authority (in Türkiye, the <strong>Personal Data Protection Authority — KVKK</strong>).</p>
+
+      <h2>10. Changes</h2>
+      <p>If new features or third-party services are added, or if legal requirements change, we will update this page and revise the effective date above.</p>
+    </article>
+
+    <footer>
+      © 2026 Fairbear Studio · <a href="../contact.html">İletişim / Contact</a>
+    </footer>
+  </div>
 </body>
 </html>

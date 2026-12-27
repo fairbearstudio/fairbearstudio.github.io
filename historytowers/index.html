@@ -1,38 +1,215 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HISTORYTOWERS — Fairbear Studio</title>
-<meta name="description" content="Tarih boyunca kule kur. Build towers through history.">
-<link rel="stylesheet" href="../style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HISTORYTOWERS — Build towers through history | Tarih boyunca kule kur</title>
+<meta name="description" content="Stack towers across 100 levels and 5,000 years of history. 100 seviyede 5000 yıllık tarih boyunca kule kur. Coming soon / Yakında.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HISTORYTOWERS — The rise of humanity / İnsanlığın yükselişi">
+<meta property="og:description" content="100 levels, 5,000 years, one tower at a time. 100 seviye, 5000 yıl, kule kule tarih.">
+<meta property="og:url" content="https://fairbearstudio.github.io/historytowers/">
+<meta property="og:image" content="https://fairbearstudio.github.io/historytowers/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1521">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="page.css">
+<script>
+(function(){var h=location.hash.slice(1),l=h==="tr"||h==="en"?h:(/^tr/i.test(navigator.language)?"tr":"en"),d=document.documentElement;
+d.lang=d.dataset.lang=l;d.classList.add("js")})();
+</script>
 </head>
 <body>
+
+<div class="stage" aria-hidden="true">
+  <div class="bg on" data-bg="ancient"></div>
+  <div class="bg" data-bg="medieval"></div>
+  <div class="bg" data-bg="industrial"></div>
+  <div class="bg" data-bg="modern"></div>
+  <div class="bg" data-bg="space"></div>
+  <div class="tint"></div>
+  <div class="motes"></div>
+</div>
+
+<nav class="top">
+  <a href="../">← Fairbear Studio</a>
+  <div class="lang" role="group" aria-label="Language / Dil">
+    <a href="#tr" data-set="tr">TR</a><a href="#en" data-set="en">EN</a>
+  </div>
+</nav>
+
+<button class="sound" type="button" aria-pressed="false" aria-label="Sound / Ses">
+  <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span lang="en">Sound</span><span lang="tr">Ses</span>
+</button>
+
 <main>
-<p><a href="../">← Fairbear Studio</a></p>
-<header>
-<img src="../img/icon.png" alt="HISTORYTOWERS">
-<h1>HISTORYTOWERS</h1>
-<p><a href="#tr">Türkçe</a> · <a href="#en">English</a> · <a href="privacy.html">Gizlilik / Privacy</a></p>
+
+<header class="hero" data-era="ancient">
+  <h1>
+    <img lang="en" src="assets/logo-en.webp" alt="HISTORYTOWERS, the rise of humanity" width="1020" height="500">
+    <img lang="tr" src="assets/logo-tr.webp" alt="HISTORYTOWERS, insanlığın yükselişi" width="1020" height="500">
+  </h1>
+  <p class="pitch"><span lang="en">One tap, one block. Can your tower survive 5,000 years?</span><span lang="tr">Bir dokunuş, bir blok. Kulen 5000 yıla dayanabilecek mi?</span></p>
+  <div class="actions">
+    <span class="soon"><span lang="en">Coming soon to mobile</span><span lang="tr">Yakında mobilde</span></span>
+    <a class="btn" href="../contact.html?app=HISTORYTOWERS"><span lang="en">Tell me when it's out</span><span lang="tr">Çıkınca haber ver</span></a>
+  </div>
+  <button class="cue" type="button" data-go="journey">
+    <span lang="en">Travel through time</span><span lang="tr">Zamanda yolculuğa çık</span><i aria-hidden="true"></i>
+  </button>
 </header>
 
-<section id="tr" lang="tr">
-<h2>100 bölümde 5000 yıllık yolculuk</h2>
-<p>Blokları tam zamanında bırak, kuleni yükselt. Piramitlerden Ay'a inişe, her kulenin gerçek bir hikâyesi var.</p>
-<div class="shots"><img src="../img/tr1.jpg" alt="1453, İstanbul'un Fethi" width="540" height="960"><img src="../img/tr2.jpg" alt="Piramitler" width="540" height="960"><img src="../img/tr3.jpg" alt="1969, Ay'a iniş" width="540" height="960"></div>
-<h2>Destek</h2>
-<p>Soru, hata bildirimi ve öneriler için <a href="../contact.html?app=HISTORYTOWERS">bize yazın</a>.</p>
+<section id="journey" class="intro" data-era="ancient">
+  <div class="glass reveal">
+    <p class="kicker"><span lang="en">The journey</span><span lang="tr">Yolculuk</span></p>
+    <h2><span lang="en">100 levels. 5,000 years.</span><span lang="tr">100 seviye. 5000 yıl.</span></h2>
+    <p><span lang="en">Every level is a real moment in history. Keep scrolling and watch the ages turn.</span><span lang="tr">Her seviye tarihte gerçek bir an. Kaydır, çağların değişmesini izle.</span></p>
+  </div>
 </section>
 
-<section id="en" lang="en">
-<h2>5,000 years in 100 levels</h2>
-<p>Drop each block at the right moment and raise your tower. From the pyramids to the Moon landing, every tower has a true story.</p>
-<div class="shots"><img src="../img/en1.jpg" alt="1453, the Conquest of Istanbul" width="540" height="960"><img src="../img/en2.jpg" alt="The pyramids" width="540" height="960"><img src="../img/en3.jpg" alt="1969, the Moon landing" width="540" height="960"></div>
-<h2>Support</h2>
-<p>Questions, bug reports and suggestions: <a href="../contact.html?app=HISTORYTOWERS">contact us</a>.</p>
+<section class="era" data-era="ancient">
+  <article class="glass reveal">
+    <p class="kicker"><span lang="en">Levels 1–20 · Antiquity</span><span lang="tr">Seviye 1–20 · İlk Çağ</span></p>
+    <h2><span lang="en">Raise the first stones</span><span lang="tr">İlk taşları dik</span></h2>
+    <ul>
+      <li><b><span lang="en">3000 BC</span><span lang="tr">MÖ 3000</span></b><span lang="en">Giza · Pyramids and Hieroglyphs</span><span lang="tr">Giza · Piramitler ve Hiyeroglifler</span></li>
+      <li><b><span lang="en">447 BC</span><span lang="tr">MÖ 447</span></b><span lang="en">Athens · Democracy and the Parthenon</span><span lang="tr">Atina · Demokrasi ve Partenon</span></li>
+    </ul>
+  </article>
 </section>
 
-<footer>© 2026 Fairbear Studio</footer>
+<section class="era right" data-era="medieval">
+  <article class="glass reveal">
+    <p class="kicker"><span lang="en">Levels 21–40 · Domes and castles</span><span lang="tr">Seviye 21–40 · Kubbeler ve kaleler</span></p>
+    <h2><span lang="en">Break down the walls of an age</span><span lang="tr">Bir çağın surlarını aş</span></h2>
+    <ul>
+      <li><b>537</b><span lang="en">Constantinople · Hagia Sophia</span><span lang="tr">Konstantinopolis · Ayasofya</span></li>
+      <li><b>1453</b><span lang="en">The Conquest of Istanbul</span><span lang="tr">İstanbul'un Fethi</span></li>
+    </ul>
+  </article>
+</section>
+
+<section class="era" data-era="industrial">
+  <article class="glass reveal">
+    <p class="kicker"><span lang="en">Levels 41–60 · Liberty and republic</span><span lang="tr">Seviye 41–60 · Özgürlük ve cumhuriyet</span></p>
+    <h2><span lang="en">Nations rise</span><span lang="tr">Uluslar yükseliyor</span></h2>
+    <ul>
+      <li><b>1776</b><span lang="en">Philadelphia · Declaration of Independence</span><span lang="tr">Philadelphia · Bağımsızlık Bildirgesi</span></li>
+      <li><b>1920</b><span lang="en">Ankara · The Grand National Assembly</span><span lang="tr">Ankara · Büyük Millet Meclisi</span></li>
+    </ul>
+  </article>
+</section>
+
+<section class="era right" data-era="modern">
+  <article class="glass reveal">
+    <p class="kicker"><span lang="en">Levels 61–80 · Modern world</span><span lang="tr">Seviye 61–80 · Modern dünya</span></p>
+    <h2><span lang="en">Reach past the sky</span><span lang="tr">Göğün ötesine uzan</span></h2>
+    <ul>
+      <li><b>1961</b><span lang="en">Baikonur · The First Human in Space</span><span lang="tr">Baykonur · Uzaydaki İlk İnsan</span></li>
+      <li><b>2004</b><span lang="en">Taipei · The Earthquake-Smart Tower</span><span lang="tr">Taipei · Depreme Akıllı Kule</span></li>
+    </ul>
+  </article>
+</section>
+
+<section class="era" data-era="space">
+  <article class="glass reveal">
+    <p class="kicker"><span lang="en">Levels 81–100 · The future</span><span lang="tr">Seviye 81–100 · Gelecek</span></p>
+    <h2><span lang="en">Build among the stars</span><span lang="tr">Yıldızların arasında kur</span></h2>
+    <ul>
+      <li><b>2175</b><span lang="en">Luna City · A Town on the Moon (future vision)</span><span lang="tr">Ay Şehri · Ay'da Bir Kasaba (gelecek vizyonu)</span></li>
+      <li><b>3000</b><span lang="en">The Summit of History</span><span lang="tr">Tarihin Zirvesi</span></li>
+    </ul>
+  </article>
+</section>
+
+<section class="play" data-era="medieval">
+  <div class="copy reveal">
+    <p class="kicker"><span lang="en">Gameplay</span><span lang="tr">Oynanış</span></p>
+    <h2><span lang="en">Time it. Drop it.</span><span lang="tr">Zamanla. Bırak.</span></h2>
+    <p><span lang="en">Tap as the block swings. Whatever hangs over the edge falls away.</span><span lang="tr">Blok salınırken dokun. Kenardan taşan parça düşer.</span></p>
+  </div>
+  <figure class="phone reveal"><img data-shot="1453" width="540" height="960" alt="Gameplay: the 1453 tower" loading="lazy"></figure>
+</section>
+
+<section class="play flip" data-era="ancient">
+  <div class="copy reveal">
+    <p class="kicker"><span lang="en">Power-ups</span><span lang="tr">Güçlendirmeler</span></p>
+    <h2><span lang="en">Chase PERFECT</span><span lang="tr">MÜKEMMEL'i kovala</span></h2>
+    <p><span lang="en">Chain perfect drops, and call on Wide, Slow or PERFECT x3 when the tower gets tense.</span><span lang="tr">Mükemmel bırakışları zincirle; kule zorlaşınca Genişlet, Yavaşlat ya da MÜKEMMEL x3 kullan.</span></p>
+  </div>
+  <figure class="phone reveal"><img data-shot="giza" width="540" height="960" alt="Gameplay: the pyramid level" loading="lazy"></figure>
+</section>
+
+<section class="play" data-era="medieval">
+  <div class="copy reveal">
+    <p class="kicker"><span lang="en">Turning points</span><span lang="tr">Dönüm noktaları</span></p>
+    <h2><span lang="en">The big moments</span><span lang="tr">Büyük anlar</span></h2>
+    <p><span lang="en">Key and turning-point levels arrive with a gong and a story card of their own.</span><span lang="tr">Önemli anlar ve dönüm noktası seviyeleri gong sesi ve kendi tarih kartıyla gelir.</span></p>
+  </div>
+  <figure class="phone reveal"><img data-shot="card" width="540" height="960" alt="History card of a turning-point level" loading="lazy"></figure>
+</section>
+
+<section class="play flip" data-era="industrial">
+  <div class="copy reveal">
+    <p class="kicker"><span lang="en">Second chance</span><span lang="tr">İkinci Şans</span></p>
+    <h2><span lang="en">Not over yet</span><span lang="tr">Henüz bitmedi</span></h2>
+    <p><span lang="en">Came close before the fall? You may get one more go by choosing to watch an ad.</span><span lang="tr">Hedefe yaklaşıp düştün mü? İstersen bir reklam izleyip devam hakkı kazanabilirsin.</span></p>
+  </div>
+  <figure class="phone reveal"><img data-shot="revive" width="540" height="960" alt="Second chance screen" loading="lazy"></figure>
+</section>
+
+<section class="play" data-era="modern">
+  <div class="copy reveal">
+    <p class="kicker"><span lang="en">Victory</span><span lang="tr">Zafer</span></p>
+    <h2><span lang="en">Open the chest</span><span lang="tr">Sandığı aç</span></h2>
+    <p><span lang="en">Clear the target, collect your gold and move on to the next year in history.</span><span lang="tr">Hedefi geç, altınını topla ve tarihin bir sonraki yılına ilerle.</span></p>
+  </div>
+  <figure class="phone reveal"><img data-shot="victory" width="540" height="960" alt="Victory screen with a treasure chest" loading="lazy"></figure>
+</section>
+
+<section class="museum" data-era="space">
+  <div class="head reveal">
+    <p class="kicker"><span lang="en">Timeline &amp; Museum</span><span lang="tr">Zaman Tüneli ve Müze</span></p>
+    <h2><span lang="en">Don't just play. Witness history.</span><span lang="tr">Sadece oynama, tarihe tanık ol.</span></h2>
+  </div>
+  <div class="duo">
+    <div class="reveal">
+      <figure class="phone"><img data-shot="map" width="540" height="960" alt="World timeline screen" loading="lazy"></figure>
+      <h3><span lang="en">World Timeline</span><span lang="tr">Dünya Zaman Tüneli</span></h3>
+      <p><span lang="en">Follow your road from city to city.</span><span lang="tr">Şehirden şehre ilerleyen yolunu takip et.</span></p>
+    </div>
+    <div class="reveal">
+      <figure class="phone"><img data-shot="museum" width="540" height="960" alt="History Museum card album" loading="lazy"></figure>
+      <h3><span lang="en">History Museum</span><span lang="tr">Tarih Müzesi</span></h3>
+      <p><span lang="en">Collect all 100 history cards.</span><span lang="tr">100 tarih kartının hepsini topla.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="final" data-era="ancient">
+  <ul class="trust reveal">
+    <li><b><span lang="en">Care in every block</span><span lang="tr">Her blokta özen</span></b><span lang="en">and in every button and pixel.</span><span lang="tr">her butonda ve pikselde de.</span></li>
+    <li><b><span lang="en">Clean screen</span><span lang="tr">Temiz ekran</span></b><span lang="en">No banners or pop-up ads, only videos you choose.</span><span lang="tr">Banner ya da araya giren reklam yok, yalnızca sizin seçtiğiniz videolar.</span></li>
+    <li><b><span lang="en">Six languages</span><span lang="tr">Altı dil</span></b><span lang="en">English, Turkish, Spanish, German, French, Portuguese.</span><span lang="tr">Türkçe, İngilizce, İspanyolca, Almanca, Fransızca, Portekizce.</span></li>
+  </ul>
+  <div class="glass reveal">
+    <img src="../img/icon.png" alt="" width="96" height="96">
+    <h2><span lang="en">Your tower is waiting</span><span lang="tr">Kulen seni bekliyor</span></h2>
+    <p><span lang="en">Coming soon from Fairbear Studio.</span><span lang="tr">Fairbear Studio'dan çok yakında.</span></p>
+    <a class="btn" href="../contact.html?app=HISTORYTOWERS"><span lang="en">Tell me when it's out</span><span lang="tr">Çıkınca haber ver</span></a>
+  </div>
+  <footer>
+    © 2026 Fairbear Studio ·
+    <a href="../"><span lang="en">Home</span><span lang="tr">Ana sayfa</span></a> ·
+    <a lang="en" href="privacy.html#en">Privacy</a><a lang="tr" href="privacy.html#tr">Gizlilik</a> ·
+    <a href="../contact.html?app=HISTORYTOWERS"><span lang="en">Contact</span><span lang="tr">İletişim</span></a>
+  </footer>
+</section>
+
 </main>
+<script src="page.js"></script>
 </body>
 </html>
