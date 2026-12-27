@@ -38,60 +38,11 @@
     .wrap {
       max-width: 820px;
       margin: 0 auto;
-      padding: 28px 20px 64px;
-    }
-
-    header.topbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 20px;
-      margin-bottom: 28px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      font-size: 0.9rem;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .brand span {
-      color: var(--accent);
-    }
-
-    nav.links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-      font-size: 0.92rem;
-    }
-
-    nav.links a {
-      color: var(--link);
-      text-decoration: none;
-      padding: 5px 11px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: var(--card);
-      transition: border-color 0.2s ease, color 0.2s ease;
-    }
-
-    nav.links a:hover,
-    nav.links a:focus-visible {
-      border-color: var(--accent);
-      color: var(--text);
+      padding: 96px 20px 64px;
     }
 
     article.policy {
+      scroll-margin-top: 96px;
       background: var(--card);
       border: 1px solid var(--border);
       border-top: 3px solid var(--accent);
@@ -172,7 +123,7 @@
 
     @media (max-width: 640px) {
       .wrap {
-        padding: 18px 14px 48px;
+        padding: 80px 14px 48px;
       }
       article.policy {
         padding: 22px 18px;
@@ -188,9 +139,6 @@
         color: #111111;
         font-size: 11pt;
       }
-      header.topbar nav.links {
-        display: none;
-      }
       article.policy {
         background: #FFFFFF;
         border: 1px solid #CCCCCC;
@@ -205,18 +153,94 @@
         border-color: #CCCCCC;
       }
     }
+    @font-face { font-family: Nunito; src: url(assets/Nunito-Bold.ttf); font-weight: 200 1000; font-display: swap; }
+    @font-face { font-family: Cinzel; src: url(assets/Cinzel-Bold.ttf); font-weight: 400 900; font-display: swap; }
+
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 340px;
+      z-index: -1;
+      background: linear-gradient(rgba(15, 21, 33, 0.15), var(--bg)), url(assets/bg-ancient.webp) center 40% / cover no-repeat;
+    }
+
+    .top {
+      position: fixed;
+      z-index: 5;
+      inset: 0 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px clamp(14px, 4vw, 40px);
+      background: linear-gradient(rgba(8, 11, 20, 0.95) 55%, rgba(8, 11, 20, 0));
+      font-family: Nunito, system-ui, sans-serif;
+    }
+
+    .top a {
+      text-decoration: none;
+      font-weight: 800;
+      color: var(--text);
+      text-shadow: 0 1px 6px #000;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 4px;
+      padding: 3px;
+      border: 1px solid rgba(243, 201, 124, 0.28);
+      border-radius: 99px;
+      background: rgba(10, 14, 24, 0.75);
+    }
+
+    .lang-switch a {
+      padding: 5px 14px;
+      border-radius: 99px;
+      font-size: 0.85rem;
+    }
+
+    html[data-lang="tr"] .lang-switch [data-set="tr"],
+    html[data-lang="en"] .lang-switch [data-set="en"] {
+      background: var(--accent);
+      color: var(--bg);
+      text-shadow: none;
+    }
+
+    html[data-lang="tr"] article[lang="en"],
+    html[data-lang="en"] article[lang="tr"] {
+      display: none;
+    }
+
+    h1 {
+      font-family: Cinzel, Georgia, serif;
+    }
+
+    @media print {
+      body::before, .top { display: none; }
+    }
   </style>
+  <script>
+    (function () {
+      function pick() {
+        var h = location.hash.slice(1);
+        var lang = h === 'tr' || h === 'en' ? h : document.documentElement.getAttribute('data-lang') ||
+          (/^tr/i.test(navigator.language || '') ? 'tr' : 'en');
+        document.documentElement.setAttribute('data-lang', lang);
+        document.documentElement.lang = lang;
+      }
+      pick();
+      addEventListener('hashchange', function () { pick(); scrollTo(0, 0); });
+    })();
+  </script>
 </head>
 <body>
+  <nav class="top" aria-label="Fairbear Studio">
+    <a href="../">← Fairbear Studio</a>
+    <div class="lang-switch">
+      <a href="#tr" data-set="tr">TR</a><a href="#en" data-set="en">EN</a>
+    </div>
+  </nav>
   <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="./">← <span>FAIRBEAR</span> STUDIO · HISTORYTOWERS</a>
-      <nav class="links" aria-label="Dil ve sayfa bağlantıları">
-        <a href="#tr">Türkçe</a>
-        <a href="#en">English</a>
-        <a href="../contact.html">İletişim / Contact</a>
-      </nav>
-    </header>
 
     <!-- TÜRKÇE VERSİYON -->
     <article id="tr" class="policy" lang="tr">
@@ -373,7 +397,7 @@
     </article>
 
     <footer>
-      © 2026 Fairbear Studio · <a href="../contact.html">İletişim / Contact</a>
+      © 2026 Fairbear Studio · <a href="./">HISTORYTOWERS</a> · <a href="../contact.html">İletişim / Contact</a>
     </footer>
   </div>
 </body>
