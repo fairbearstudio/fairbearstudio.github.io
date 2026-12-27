@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İletişim / Contact — Fairbear Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p><a href="./">← Fairbear Studio</a></p>
+<h1>İletişim / Contact</h1>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="ed6604dc-de32-44b4-bdee-9d82fd7e11db">
+<input type="hidden" name="subject" value="Fairbear Studio iletişim formu">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+<label>Uygulama / App<select name="app" id="app"><option>HISTORYTOWERS</option><option>Diğer / Other</option></select></label>
+<label>Ad / Name<input type="text" name="name" required></label>
+<label>E-posta / Email<input type="email" name="email" required></label>
+<label>Mesaj / Message<textarea name="message" rows="6" required></textarea></label>
+<button type="submit">Gönder / Send</button>
+</form>
+<footer>© 2026 Fairbear Studio</footer>
+</main>
+<script>
+const app = new URLSearchParams(location.search).get("app");
+const list = document.getElementById("app");
+if ([...list.options].some(o => o.value === app)) list.value = app;
+</script>
+</body>
+</html>

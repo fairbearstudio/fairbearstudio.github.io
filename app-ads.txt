@@ -1,0 +1,2 @@
+# AdMob publisher ID bekleniyor. AdMob > Uygulamalar > app-ads.txt satirini kopyalayip # isaretini kaldirin:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
