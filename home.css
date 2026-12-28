@@ -47,11 +47,19 @@ h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;margin-bottom:40px}
 .card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--amber);border-radius:18px;padding:28px}
 .card h3{font-size:1.2rem;margin-bottom:10px}
 .card p{margin:0;color:#c3c8d3}
+.follow{padding-top:0}
+.follow .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.follow h2{margin-bottom:16px}
+.follow p{color:#c3c8d3}
+.follow .kicker{color:var(--amber)}
+.follow .btn{margin:12px 0 0}
+.qr{flex:none;background:#fff;color:var(--navy);border-radius:22px;padding:8px 8px 14px;text-align:center;text-decoration:none;font-weight:600;font-size:.85rem}
+.qr img{display:block;width:220px;height:auto;border-radius:16px;margin-bottom:4px}
 .cta{text-align:center;background:var(--cream);color:var(--navy);padding:80px 24px}
 .cta h2{margin-bottom:12px}
 .cta .btn{margin-top:24px;background:var(--navy);color:var(--cream)}
 .cta .btn:hover{background:#27334c}
 footer{padding:36px 0;font-size:.9rem;color:#9aa1b2;text-align:center}
-@media(max-width:800px){.game{grid-template-columns:1fr;padding:28px 20px}.cards{grid-template-columns:1fr}section.block{padding:64px 0}}
+@media(max-width:800px){.game{grid-template-columns:1fr;padding:28px 20px}.cards{grid-template-columns:1fr}.follow .wrap{display:block;text-align:center}.qr{display:none}section.block{padding:64px 0}}
 @media(max-width:520px){.brand span{display:none}nav ul{gap:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
